@@ -27,6 +27,9 @@ Junior CS student in Dallas. Most of these started as a problem I had that week 
 
 ## Hackathons
 
+<img src="assets/icons/speakup.png" width="40" align="left" hspace="10" alt="Speak Up icon" /> **[Speak Up](https://github.com/godfreyponce/speakup-hackedge-2026)**<br>HackEdge 2026, 1st place in Track 3. A speech screener for school speech therapists that runs offline on a TI board. I trained the speech model
+<br clear="left">
+
 <img src="assets/icons/ithaca.png" width="40" align="left" hspace="10" alt="ITHACA icon" /> **[ITHACA](https://github.com/godfreyponce/hackuta-26)**<br>HackUTA 2026. A webcam fighting game where a friend on FaceTime forges your weapons. I built the call agent
 <br clear="left">
 
